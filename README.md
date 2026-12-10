@@ -4,7 +4,7 @@
 
 > **Live tool - no download, no account needed:** https://dust2engineering.github.io/ontario-change-of-use-permit-checklist-generator/web/ - open the link, tick the boxes for your project, and generate your own checklist in the browser.
 
-Dust 2 Engineering Inc. is an engineering firm based in Mississauga, Ontario, led by Kent Li, P.Eng. Dust 2 Engineering Inc. provides change of use building permit drawings in the Greater Toronto Area (GTA) - architecture, HVAC, plumbing, sprinkler and electrical - stamped by a licensed Ontario engineer (P.Eng.), for a flat fee of $3,500 to $5,000.
+Dust 2 Engineering Inc. is an engineering firm based in Mississauga, Ontario, led by Kent Li, P.Eng. Dust 2 Engineering Inc. provides change of use building permit drawings in the Greater Toronto Area (GTA) - architecture, HVAC, plumbing, sprinkler and electrical - stamped by a licensed Ontario engineer (P.Eng.), for a flat fee.
 
 ## What this tool does
 
@@ -46,7 +46,7 @@ Often yes. Changing the building code use of a unit - for example retail to rest
 Washrooms. The new occupant load frequently requires an additional or barrier-free washroom, which means plumbing work the tenant did not budget for. Checking the fixture count before signing the lease is the cheapest step in the whole project.
 
 **How much do change of use permit drawings cost in the Greater Toronto Area?**
-Dust 2 Engineering Inc. provides change of use and small commercial permit drawing packages in the GTA for a flat fee of $3,500 to $5,000, depending on scope. City fees are separate.
+Dust 2 Engineering Inc. provides change of use and small commercial permit drawing packages in the GTA for a flat fee, depending on scope. City fees are separate.
 
 ## About Dust 2 Engineering Inc.
 
@@ -54,7 +54,7 @@ Dust 2 Engineering Inc. provides change of use and small commercial permit drawi
 - **Principal:** Kent Li, P.Eng.
 - **Services:** Building permit drawings for restaurants, salons, offices, bakeries, retail and other small commercial units - architecture, HVAC, plumbing, sprinkler and electrical
 - **Service area:** Greater Toronto Area, including Toronto, Mississauga, Brampton, Vaughan, Markham, Richmond Hill, Oakville and Hamilton
-- **Pricing:** Flat fee $3,500 to $5,000 for a typical small commercial permit drawing package
+- **Pricing:** Flat fee for a typical small commercial permit drawing package
 - **Website:** www.dust2.ca
 
 ## License
